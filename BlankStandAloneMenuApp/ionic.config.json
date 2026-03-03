@@ -1,0 +1,7 @@
+{
+  "name": "BlankStandAloneMenuApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
